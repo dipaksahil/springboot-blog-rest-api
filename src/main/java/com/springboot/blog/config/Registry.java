@@ -8,7 +8,7 @@ public class Registry {
     public static boolean IS_AWS = false;
     public static boolean IS_UAT = false;
     public static boolean IS_ONLINE = false;
-    public static boolean IS_SENDEMAIL = false;
+    public static boolean IS_SENDEMAIL = true;
 
     private static final Map<String, Object> registry = new HashMap<String, Object>();
     private static final Map<String, String> webclientbaseurl = new HashMap<String, String>();
