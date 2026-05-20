@@ -1,0 +1,25 @@
+
+^
+java:S1192)"IDefine a constant instead of duplicating this literal "Category" 3 times.(ãºç;
+z
+java:S14881"dImmediately return this expression instead of assigning it to the temporary variable "postResponse".(Ûýñë
+u
+java:S1488{"_Immediately return this expression instead of assigning it to the temporary variable "postDto".(ªõæ…
+r
+java:S1488†"\Immediately return this expression instead of assigning it to the temporary variable "post".(âõ¹
+m
+java:S6204C"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(±ïøÑúÿÿÿÿ
+V
+java:S1612C";Replace this lambda with method reference 'this::mapToDTO'.(±ïøÑúÿÿÿÿ
+W
+java:S1854p"<Remove this useless assignment to local variable "category".(àÒ“Úýÿÿÿÿ
+H
+java:S1481p"-Remove this unused "category" local variable.(àÒ“Úýÿÿÿÿ
+h
+java:S6204v"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ª™¨¹
+H
+java:S1611u"2Remove the parentheses around the "post" parameter(œëÎ‚
+Q
+java:S1612u";Replace this lambda with method reference 'this::mapToDTO'.(œëÎ‚
+Q	java:S125|"<This block of commented-out lines of code should be removed.(¦Ôú™
+W	java:S125‡"<This block of commented-out lines of code should be removed.(Ò¡Ú¹þÿÿÿÿ
