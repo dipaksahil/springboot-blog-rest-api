@@ -5,7 +5,7 @@ import java.util.Map;
 
 public class Registry {
     public static boolean IS_AWS = false;
-    public static boolean IS_UAT = false;
+    public static boolean IS_UAT = true;
     public static boolean IS_ONLINE = false;
     public static boolean IS_SENDEMAIL = false;
 
