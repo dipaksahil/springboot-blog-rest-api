@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Registry {
+    public static boolean IS_TEST = false;
     public static boolean IS_AWS = false;
     public static boolean IS_UAT = false;
     public static boolean IS_ONLINE = false;
